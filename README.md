@@ -1,19 +1,19 @@
-## ORIVEXY Verify
+## ORIVEXY Verify — pay the right person
 
-**Before you pay, check every IBAN belongs to the right person.**
-It matches your payment batch against the bank's account ownership certificate and flags, payment by payment,
-whether the account is correct, belongs to someone else, or is missing. 100 % local: no bank data leaves your server or computer.
+An Odoo module for companies that pay suppliers by bank transfer.
+Every payment is a ticket. Before anyone signs, the IBAN of the document attached to the ticket is checked against
+the bank's ownership certificate of that supplier; then two different people sign, and only then the SEPA file exists.
+Everything runs inside your Odoo: no bank data leaves your server.
 
-**Antes de pagar, comprueba que cada IBAN es de quien dice ser.** Cruza tu remesa con el certificado de titularidad
-del banco y marca cada pago como correcto, de otro titular o sin certificado. Todo en local.
+**Paga a quien toca.** Cada pago es un ticket: el IBAN del documento se compara con el certificado de titularidad
+del banco, firman dos personas distintas y solo entonces sale el fichero SEPA. Todo dentro de tu Odoo.
+
+![ORIVEXY Verify](orivexy-verify.png)
 
 | | |
 |---|---|
-| 🧩 Odoo 15 · 16 · 17 · 18 · 19 · 20 | [Buy on Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_validator) |
-| 🖥️ Desktop app for Windows, macOS and Linux | Included, installed from Odoo in one command |
-| ▶️ Try it without signing up | [Live demo](https://orivexy.github.io/demo/) |
-| 🌐 Website | [English](https://orivexy.github.io/en/) · [Español](https://orivexy.github.io/) |
-
-![ORIVEXY Verify](https://orivexy.github.io/img/banner_en.gif)
+| 🧩 Odoo 15 · 16 · 17 · 18 · 19 · 20 | [Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_payments) |
+| 🌐 Website | [English](https://orivexy.github.io/) · [Español](https://orivexy.github.io/es/) · [Català](https://orivexy.github.io/ca/) |
+| 📘 Odoo.sh installation | [Guide](https://orivexy.github.io/odoo-sh/) |
 
 Contact: ericmunizgeneb@gmail.com

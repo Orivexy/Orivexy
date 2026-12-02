@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="orivexy-verify.png" alt="ORIVEXY Verify: a valid IBAN can belong to someone else" width="760">
+  <img src="orivexy-verify.gif" alt="ORIVEXY Verify: pay the right person. The IBAN of each invoice compared with the bank certificate" width="760">
 </p>
 
 <h2 align="center">ORIVEXY Verify — pay the right person</h2>

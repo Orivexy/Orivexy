@@ -5,7 +5,7 @@
 <h2 align="center">ORIVEXY Verify — pay the right person</h2>
 
 <p align="center">
-  <img alt="Odoo 15 to 20" src="https://img.shields.io/badge/Odoo-15%20%C2%B7%2016%20%C2%B7%2017%20%C2%B7%2018%20%C2%B7%2019%20%C2%B7%2020-714B67">
+  <img alt="Odoo 16 to 20" src="https://img.shields.io/badge/Odoo-16%20%C2%B7%2017%20%C2%B7%2018%20%C2%B7%2019%20%C2%B7%2020-714B67">
   <img alt="Self-hosted or Odoo.sh" src="https://img.shields.io/badge/runs%20on-self--hosted%20%C2%B7%20Odoo.sh-0F2747">
   <img alt="No external calls" src="https://img.shields.io/badge/data-stays%20in%20your%20Odoo-0E6B3C">
   <img alt="449.99 euros one-time" src="https://img.shields.io/badge/%E2%82%AC449.99-one--time-B7791F">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments"><b>Odoo Apps · €449.99 one-time</b></a>
-  &nbsp;·&nbsp; Odoo 15 · 16 · 17 · 18 · 19 · 20
+  &nbsp;·&nbsp; Odoo 16 · 17 · 18 · 19 · 20
   &nbsp;·&nbsp; <a href="https://orivexy.github.io/">Website</a>
 </p>
 

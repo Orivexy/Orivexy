@@ -20,13 +20,13 @@
 **ORIVEXY Verify** is an Odoo module for companies that pay suppliers by bank transfer. It stops the fraud that comes as
 an ordinary email: *“we have changed our bank account”*. Every payment is a ticket. Before anyone signs, the IBAN of the
 invoice is compared with the bank certificate of that supplier. Two different people sign the same version, and only
-then the SEPA file exists.
+then is it authorised.
 
 ## How it works
 
-| 1 · Ticket | 2 · Validate | 3 · Two signatures | 4 · SEPA file |
+| 1 · Ticket | 2 · Validate | 3 · Two signatures | 4 · Authorised |
 |---|---|---|---|
-| The request with its invoice, amount and supplier, by hand or from an email. | Each file's IBAN against the supplier's bank certificate. | Two named people approve the same version, never the same one twice. | pain.001 for the bank, checked against the ISO 20022 schema. |
+| The request with its invoice, amount and supplier, by hand or from an email. | Each file's IBAN against the supplier's bank certificate. | Two named people approve the same version, never the same one twice. | The ticket keeps who signed, when and the fingerprint of what was signed. |
 
 <table>
   <tr>
@@ -60,7 +60,7 @@ company mailbox, your Odoo connects to that mail provider with the account you s
 ## En español
 
 **Comprueba el IBAN de cada proveedor en Odoo antes de pagar.** Cada pago es un ticket: la cuenta de la factura se
-compara con el certificado del banco, firman dos personas distintas y solo entonces sale el fichero SEPA. Odoo 16 a 20,
+compara con el certificado del banco, firman dos personas distintas y solo entonces queda autorizado. Odoo 16 a 20,
 en servidor propio u Odoo.sh. 449,99 €, una vez por versión de Odoo.
 [Pedir una demo](mailto:ericmunizgeneb@gmail.com?subject=Demo%20de%20ORIVEXY%20Verify) ·
 [Web en español](https://orivexy.github.io/es/) · [Guía de instalación en vídeo](https://orivexy.github.io/odoo-sh/)
